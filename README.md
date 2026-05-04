@@ -193,39 +193,52 @@ Real-world backend engineering across 3 production environments with 5,000+ acti
 
 ---
 
-## 📊 GitHub Stats
+## 📐 Accuracy Benchmarks
 
-<div align="center">
+> Numbers from real evaluation runs — not vibe checks.
 
-<img height="180em" src="https://github-stats-alpha.vercel.app/api?username=Titankunal&cc=000&tc=00D9FF&ic=fff&bc=000" />
-
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Titankunal&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" />
-
-</div>
-
----
-
-## 🏆 Achievements
-
-<div align="center">
-
-[![committers.top badge](https://user-badge.committers.top/india/Titankunal.svg)](https://user-badge.committers.top/india/Titankunal.html)
-
-</div>
+| System | Metric | Tool | Score |
+|--------|--------|------|-------|
+| RAG-Wikipedia | Faithfulness | DeepEval | **100%** |
+| RAG-Wikipedia | Vector Search Latency | FAISS (CPU) | **< 50ms** |
+| TranscriptAI — Intent Detector | Accuracy (after 4 fix cycles) | Manual eval | **75–85%** |
+| TranscriptAI — Hallucination Guard | Fabricated claims in output | Rule-based audit | **0** |
+| TranscriptAI — PII Leak Rate | PII reaching LLM context | Position-based NER | **0%** |
+| Backend API | Response time (post-optimization) | Load testing | **85ms** (↓ from 300ms) |
 
 ---
 
-## 📈 Contribution Graph
+## ⚔️ Hard Problems I've Solved
 
-<div align="center">
+**The LLM grading its own output problem**
+Standard RAG evals often let the LLM judge whether its own answer was faithful — which is circular. I built a rule-based overlap guard (`|claim ∩ source| / |claim|`) that grades output without involving the model at all. No self-reporting. Verifiable by a human in 30 seconds.
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Titankunal&theme=tokyo-night&hide_border=true&area=true" />
+**Intent detection that doesn't collapse under ambiguity**
+Hard-coded classifiers break on edge cases. I built a soft multi-pattern detector across 16 intent patterns with weighted signal aggregation — so ambiguous inputs get a confidence distribution, not a wrong binary label. Accuracy went from 22% to 75–85% across 4 structured fix cycles.
 
-</div>
+**PII reaching the LLM before you can stop it**
+Regex-based scrubbing misses contextual PII. I moved anonymization upstream using position-based NER — entities are replaced with typed placeholders before the LLM ever sees the request. The original values are never in the prompt, not masked after the fact.
+
+**A monolith that couldn't deploy fast enough**
+A 300ms API serving 5,000+ users hit its ceiling. MongoDB query profiling + strategic indexing brought it to 85ms. The same codebase then got decomposed into microservices, cutting deploy time by 50% without a full rewrite.
+
+---
+
+## 🧠 AI Hot Takes
+
+```
+💬  "Eval frameworks are more important than model choice.
+     You can't improve what you can't measure."
+
+💬  "RAG without a faithfulness check is just confident hallucination
+     with extra steps."
+
+💬  "Most 'AI products' are just prompt wrappers with no fallback,
+     no evals, and no error handling. That's not engineering."
+
+💬  "The best LLM for production is the one you've actually
+     benchmarked on your own data — not the one that won a leaderboard."
+```
 
 ---
 
