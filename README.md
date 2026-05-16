@@ -1,180 +1,85 @@
-<div align="center">
+# Kunal Bisht
 
-# Hey, I'm Kunal Bisht 👋
+AI Engineer from Pithoragarh, India — building LLM systems that actually work.
 
-### `AI Engineer` · `LLM Systems` · `NLP Pipelines` · `Full Stack`
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+AI+Systems+That+Actually+Work;LLM+Pipelines+%7C+RAG+%7C+NLP+Engineering;FastAPI+%7C+Node.js+%7C+React+%7C+Python;Always+Learning+%7C+Always+Shipping" alt="Typing SVG" />
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kunalhere)
-[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kunalbisht909@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=Titankunal&style=for-the-badge&color=00d9ff&label=PROFILE+VIEWS)](https://github.com/Titankunal)
-
-</div>
+[LinkedIn](https://linkedin.com/in/kunalhere) · kunalbisht909@gmail.com · JLPT N5 🇯🇵
 
 ---
 
-## ⚡ About Me
+## What I've built
 
-```python
-class KunalBisht:
-    role     = "AI Engineer"
-    location = "Pithoragarh, India 🏔️"
+### TranscriptAI — Meeting intelligence for EN · HI · JA
+> *"LLMs are great at extraction. They're terrible at cultural nuance."*
 
-    currently_working_on = [
-        "LLM pipelines with real evaluation",
-        "RAG systems that don't hallucinate",
-        "NLP — entity detection, intent classification",
-        "Full-stack AI apps",
-    ]
+I built a meeting analysis system and hit a wall at 22% accuracy. The problem wasn't the LLM — it was that no amount of prompting teaches a model what nemawashi means in a real boardroom.
 
-    learning  = ["Agentic AI workflows", "Hybrid retrieval", "RAGAS evals"]
-    open_to   = "AI Engineer / GenAI Developer roles"
-    contact   = "kunalbisht909@gmail.com"
-```
+So I went and learned it myself. Two months of Japanese business linguistics, 16 soft-rejection patterns, MeCab morphological analysis for keigo detection. Then wired it as a post-processing NLP layer on top of the LLM output.
+
+93% accuracy. 5 iterations. Every drop in accuracy had a specific root cause and a specific fix.
+
+**What's actually interesting here:**
+- Hallucination guard is rule-based token overlap — the LLM never grades its own output
+- PII masking runs locally before the transcript reaches any API. Zero data leaves the machine unmasked.
+- Same person written as 田中, Tanaka, and "the Director" resolves to one speaker identity
+- 3-tier fallback: Groq → Ollama → Mock. Explicit UX signal at each tier, not silent degradation
+
+**[github.com/aiKunalBisht/Transcript-ai](https://github.com/aiKunalBisht/Transcript-ai)** · **[Live on HuggingFace](https://huggingface.co/spaces/KunalTheBeast/TranscriptAI)**
+
+`FastAPI` `Groq` `MeCab` `FAISS` `Streamlit` `GitHub Actions` `21 tests passing`
 
 ---
 
-## 🚀 Projects
+### RAG-Wikipedia — QA grounded in 241k articles
+Built to answer a specific question: how bad does RAG actually get at scale?
 
-<table>
-<tr>
-<td width="50%">
-
-### 🤖 [TranscriptAI](https://github.com/Titankunal/Transcript-ai)
-**AI Meeting Intelligence Platform**
-
-Transcript analysis app that takes audio and extracts intents, anonymizes PII, and summarizes — all without letting the LLM see raw sensitive data.
-
-- Groq → Ollama → mock fallback chain
-- PII anonymization via position-based NER (before the LLM sees anything)
-- Rule-based hallucination guard — no self-grading
-- Intent detector across 16 patterns (took 4 fix cycles to get right)
-- Accuracy improved from ~22% → ~75–85% through structured debugging
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-
-</td>
-<td width="50%">
-
-### 📚 [RAG-Wikipedia](https://github.com/Titankunal/rag-wikipedia)
-**Open-Book QA over 241,000 Articles**
-
-Built a RAG system over a large Wikipedia index to ground LLM answers in actual sources instead of letting it guess.
-
-- 241k articles → ~39k semantic chunks with FAISS
+- 241k Wikipedia articles → ~39k semantic chunks with FAISS
 - Sub-50ms vector search on CPU
-- Faithfulness benchmarked with DeepEval — scored 100% on test set
-- FastAPI backend for real-time QA
+- 100% faithfulness on DeepEval test set
+- FastAPI endpoint
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🚌 TransitIntel
-**ML Transport Delay Predictor**
-
-End-to-end ML pipeline from raw CSV to a deployed prediction API with dashboards. My first real attempt at the full MLOps cycle.
-
-- XGBoost with feature engineering
-- 4 interactive Plotly dashboards
-- Deployed with Gunicorn + Nginx
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=flat-square&logo=xgboost&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-
-</td>
-<td width="50%">
-
-### 🏗️ Backend Work
-**APIs & Microservices**
-
-Built and maintained backends for a few production platforms. Learned a lot about what breaks at scale.
-
-- Brought API response time from ~300ms → ~85ms via query profiling + indexing
-- JWT RBAC for a 5,000+ user platform
-- Migrated a monolith to microservices — sped up deploys
-- TypeScript + strict mode made a noticeable difference in bugs caught early
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-</td>
-</tr>
-</table>
+**[github.com/aiKunalBisht/rag-wikipedia](https://github.com/aiKunalBisht/rag-wikipedia)**
 
 ---
 
-## 🛠️ Tech Stack
+### Production backend — 5,000+ users
+Backend engineering on a live college review platform.
 
-### 🤖 AI / ML
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+The interesting parts: brought response time from ~300ms → ~85ms through query profiling and indexing, not rewrites. JWT RBAC across user roles. Monolith → microservices migration that actually reduced deploy complexity instead of adding it.
 
-### ⚙️ Backend & APIs
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-
-### 🎨 Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-### 🗄️ Databases & Cloud
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DD0031?style=for-the-badge&logo=redis&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
-
-### 🧪 Testing & DevOps
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+`Node.js` `MongoDB` `TypeScript` `Next.js`
 
 ---
 
-## 📊 GitHub Stats
+### TransitIntel — ML pipeline from CSV to deployed API
+End-to-end: raw data → feature engineering → XGBoost → prediction API → 4 Plotly dashboards → Gunicorn + Nginx. First time I owned the full MLOps cycle.
 
-<div align="center">
-
-![Kunal's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Titankunal&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Titankunal&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
+**[github.com/aiKunalBisht/TransitIntel](https://github.com/aiKunalBisht/TransitIntel)**
 
 ---
 
-## 🎯 What I'm Focusing on Right Now
+## Stack
 
-- Getting better at LLM evaluation (DeepEval, RAGAS)
-- Exploring hybrid dense/sparse retrieval for RAG
-- Learning more about agentic AI and multi-step reasoning
-- Contributing to open-source AI tooling
+**AI/ML** — Python, scikit-learn, PyTorch, Pandas, NumPy, LangChain, FAISS, Groq, Whisper, MeCab, Sentence-Transformers, RAG, LLM eval (DeepEval, RAGAS), Prompt Engineering
+
+**Backend** — FastAPI, Node.js, Express, Flask, PostgreSQL, MongoDB, Redis, Docker, JWT
+
+**Frontend** — React, Next.js, Tailwind CSS, TypeScript
 
 ---
 
-<div align="center">
+## Background
 
-Looking for **AI Engineer / GenAI Developer** roles. Happy to chat!
+Master's in Data Science & Business Analytics — Simplilearn x IBM
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kunalhere)
-[![Email](https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kunalbisht909@gmail.com)
+B.Tech Computer Science & Engineering
 
-</div>
+Statistics · Probability · Model training and evaluation · Data analytics
+
+---
+
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aiKunalBisht&show_icons=true&theme=tokyonight&hide_border=true&hide=stars)](https://github.com/aiKunalBisht)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aiKunalBisht&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/aiKunalBisht)
+
+---
+
+Open to **AI/ML Engineer** and **GenAI Developer** roles — India and Japanese MNCs.
