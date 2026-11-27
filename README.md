@@ -1,85 +1,135 @@
-# Kunal Bisht
+<div align="center">
 
-AI Engineer from Pithoragarh, India — building LLM systems that actually work.
+<table border="0" width="100%" cellpadding="16">
+<tr>
+<td align="left" valign="middle" width="58%">
 
-[LinkedIn](https://linkedin.com/in/kunalhere) · kunalbisht909@gmail.com · JLPT N5 🇯🇵
+<h1>Hi, I'm <b>Kunal</b> 👋</h1>
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=70A5FD&width=480&lines=AI+Engineer+%C2%B7+NLP+%C2%B7+%E6%97%A5%E6%9C%AC%E8%AA%9E%E5%AD%A6%E7%BF%92%E4%B8%AD;Building+multilingual+LLM+systems;FastAPI+%C2%B7+LangChain+%C2%B7+MeCab+%C2%B7+FAISS;Pithoragarh+%E2%86%92+Bengaluru" alt="Typing SVG" />
 
-## What I've built
+<br/><br/>
 
-### TranscriptAI — Meeting intelligence for EN · HI · JA
-> *"LLMs are great at extraction. They're terrible at cultural nuance."*
+Building AI systems that understand what's actually being said —<br/>not just what the transcript shows.
 
-I built a meeting analysis system and hit a wall at 22% accuracy. The problem wasn't the LLM — it was that no amount of prompting teaches a model what nemawashi means in a real boardroom.
+<br/><br/>
 
-So I went and learned it myself. Two months of Japanese business linguistics, 16 soft-rejection patterns, MeCab morphological analysis for keigo detection. Then wired it as a post-processing NLP layer on top of the LLM output.
+<img src="https://komarev.com/ghpvc/?username=aiKunalBisht&color=70a5fd&style=flat-square&label=Visitors" />&nbsp;
+<img src="https://img.shields.io/badge/%F0%9F%94%A7%20Building-TranscriptAI%20%E2%80%94%20NLP%20Pipeline-6e40c9?style=flat-square" />&nbsp;
+<img src="https://wakatime.com/badge/user/YOUR_WAKATIME_USER_ID.svg?style=flat-square" />
 
-93% accuracy. 5 iterations. Every drop in accuracy had a specific root cause and a specific fix.
+</td>
+<td align="right" valign="middle" width="42%">
 
-**What's actually interesting here:**
-- Hallucination guard is rule-based token overlap — the LLM never grades its own output
-- PII masking runs locally before the transcript reaches any API. Zero data leaves the machine unmasked.
-- Same person written as 田中, Tanaka, and "the Director" resolves to one speaker identity
-- 3-tier fallback: Groq → Ollama → Mock. Explicit UX signal at each tier, not silent degradation
+<!-- Download an anime/lofi mountain night GIF, create an assets/ folder in this repo, upload as banner.gif -->
+<img src="<img width="3840" height="2160" alt="bg" src="https://github.com/user-attachments/assets/cd39f104-0cc1-47a3-917c-c0169885cb5c" />" width="100%" alt="banner"/>
 
-**[github.com/aiKunalBisht/Transcript-ai](https://github.com/aiKunalBisht/Transcript-ai)** · **[Live on HuggingFace](https://huggingface.co/spaces/KunalTheBeast/TranscriptAI)**
-
-`FastAPI` `Groq` `MeCab` `FAISS` `Streamlit` `GitHub Actions` `21 tests passing`
-
----
-
-### RAG-Wikipedia — QA grounded in 241k articles
-Built to answer a specific question: how bad does RAG actually get at scale?
-
-- 241k Wikipedia articles → ~39k semantic chunks with FAISS
-- Sub-50ms vector search on CPU
-- 100% faithfulness on DeepEval test set
-- FastAPI endpoint
-
-**[github.com/aiKunalBisht/rag-wikipedia](https://github.com/aiKunalBisht/rag-wikipedia)**
+</td>
+</tr>
+</table>
 
 ---
 
-### Production backend — 5,000+ users
-Backend engineering on a live college review platform.
+<table border="0" width="100%">
+<tr>
+<td valign="top" align="left" width="50%">
 
-The interesting parts: brought response time from ~300ms → ~85ms through query profiling and indexing, not rewrites. JWT RBAC across user roles. Monolith → microservices migration that actually reduced deploy complexity instead of adding it.
+### 👤 About Me
+
+🖥️ &nbsp;**Interest:** GenAI · NLP · AI Applications  
+🎯 &nbsp;**Currently:** Building TranscriptAI (audio → insights)  
+📖 &nbsp;**Learning:** 日本語 (JLPT N5 → N3)  
+📍 &nbsp;**Background:** CSE (B.Tech) · Bengaluru, India  
+
+</td>
+<td valign="top" align="left" width="50%">
+
+### 🔧 Tech Stack
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,docker,nodejs,ts,react,mongodb,postgresql,redis,github&perline=5" />
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## Projects
+
+**[TranscriptAI](https://github.com/aiKunalBisht/Transcript-ai)** · [Live](https://huggingface.co/spaces/KunalTheBeast/TranscriptAI)  
+Meeting intelligence for EN · HI · JA. Started at 22% accuracy. The model wasn't the problem — my understanding of the domain was. Two months in Japanese business linguistics later: 93.8% across five iterations. Every drop had a cause. Every fix had a reason.
+
+`FastAPI` `Groq` `MeCab` `FAISS` `ChromaDB` `Redis` `Docker` `MLflow` `21 tests passing`
+
+---
+
+**[RAG-Wikipedia](https://github.com/aiKunalBisht/rag-wikipedia)**  
+241k articles → ~39k semantic chunks → sub-50ms vector search on CPU. Built to find where RAG actually breaks at scale.
+
+`Python` `FAISS` `FastAPI` `HuggingFace`
+
+---
+
+**CollegeTruth · Production backend · 5,000+ users**  
+300ms → 85ms through query profiling and indexing, not rewrites. JWT RBAC across user roles. Monolith → microservices that reduced deploy complexity instead of adding to it.
 
 `Node.js` `MongoDB` `TypeScript` `Next.js`
 
 ---
 
-### TransitIntel — ML pipeline from CSV to deployed API
-End-to-end: raw data → feature engineering → XGBoost → prediction API → 4 Plotly dashboards → Gunicorn + Nginx. First time I owned the full MLOps cycle.
-
-**[github.com/aiKunalBisht/TransitIntel](https://github.com/aiKunalBisht/TransitIntel)**
-
----
-
-## Stack
-
-**AI/ML** — Python, scikit-learn, PyTorch, Pandas, NumPy, LangChain, FAISS, Groq, Whisper, MeCab, Sentence-Transformers, RAG, LLM eval (DeepEval, RAGAS), Prompt Engineering
-
-**Backend** — FastAPI, Node.js, Express, Flask, PostgreSQL, MongoDB, Redis, Docker, JWT
-
-**Frontend** — React, Next.js, Tailwind CSS, TypeScript
+**[TransitIntel](https://github.com/aiKunalBisht/TransitIntel)**  
+Raw CSV to deployed prediction API. XGBoost, feature engineering, Plotly dashboards, Gunicorn + Nginx. Full MLOps ownership, end to end.
 
 ---
 
 ## Background
 
-Master's in Data Science & Business Analytics — Simplilearn x IBM
-
-B.Tech Computer Science & Engineering
-
-Statistics · Probability · Model training and evaluation · Data analytics
+Post Graduate Program, Data Science & Business Analytics — Simplilearn × IBM  
+B.Tech, Computer Science & Engineering — NPSEI
 
 ---
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aiKunalBisht&show_icons=true&theme=tokyonight&hide_border=true&hide=stars)](https://github.com/aiKunalBisht)
+## 日本語 / Japanese
+
+JLPT N5 · Studying toward N3.
+
+I implemented keigo formality detection and nemawashi soft-rejection identification in TranscriptAI — not because a job description asked for it, but because the software didn't work without understanding what was actually being communicated in the room.
+
+That's the same reason I study the language. Some things don't translate. You have to learn the system.
+
+---
+
+<div align="center">
+
+<table border="0" width="100%">
+<tr>
+<td align="left"><h3>🐍 Contribution Snake</h3></td>
+<td align="right"><img src="https://img.shields.io/badge/Powered%20by-GitHub%20Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" /></td>
+</tr>
+</table>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aiKunalBisht/aiKunalBisht/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aiKunalBisht/aiKunalBisht/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/aiKunalBisht/aiKunalBisht/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+</picture>
+
+---
+
+Open to **AI/NLP Engineer** and **GenAI Developer** roles — India and Japanese MNCs.
+
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aiKunalBisht&show_icons=true&theme=tokyonight&hide_border=true&hide=stars)](https://github.com/aiKunalBisht)&nbsp;
 [![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aiKunalBisht&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/aiKunalBisht)
 
 ---
 
-Open to **AI/ML Engineer** and **GenAI Developer** roles — India and Japanese MNCs.
+### 🔗 Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kunalhere)&nbsp;
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aiKunalBisht)&nbsp;
+[![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-FFD21E?style=for-the-badge)](https://huggingface.co/KunalTheBeast)&nbsp;
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kunalbisht909@gmail.com)
+
+</div>
