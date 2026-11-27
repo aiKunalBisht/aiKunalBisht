@@ -22,7 +22,7 @@ Building AI systems that understand what's actually being said —<br/>not just 
 <td align="right" valign="middle" width="42%">
 
 <!-- Download an anime/lofi mountain night GIF, create an assets/ folder in this repo, upload as banner.gif -->
-<img src="<img width="3840" height="2160" alt="bg" src="https://github.com/user-attachments/assets/cd39f104-0cc1-47a3-917c-c0169885cb5c" />" width="100%" alt="banner"/>
+<img src="https://github.com/user-attachments/assets/cd39f104-0cc1-47a3-917c-c0169885cb5c" width="100%" alt="banner"/>
 
 </td>
 </tr>
@@ -53,6 +53,22 @@ Building AI systems that understand what's actually being said —<br/>not just 
 </table>
 
 </div>
+
+---
+
+## 👾 Outside the Terminal
+
+I'm from Pithoragarh, Uttarakhand, and currently based in Bengaluru.
+
+Most of my days involve balancing work, learning, and building things. I enjoy experimenting with technology, exploring AI applications, and turning ideas into projects that actually work. I tend to learn best by getting my hands dirty, making mistakes, and figuring things out along the way.
+
+Outside technology, I'm quite into sports. Cricket, volleyball, football, and badminton have always been part of my life. Growing up in the hills, being outdoors and playing sports was simply a part of everyday life.
+
+I'm also learning Japanese. What initially started as an interest in anime gradually turned into an appreciation for the language, culture, communication, and attention to detail. That curiosity has even found its way into my projects through experiments with **Keigo detection** and **Nemawashi identification**.
+
+I enjoy a good laugh, pointless conversations, competitive sports, and the occasional deep dive into something I probably didn't need to spend hours figuring out.
+
+**Still learning. Still building. Always curious.**
 
 ---
 
