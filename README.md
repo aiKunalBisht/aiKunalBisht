@@ -1,32 +1,19 @@
 <div align="center">
 
-<table border="0" width="100%" cellpadding="16">
-<tr>
-<td align="left" valign="middle" width="58%">
-
 <h1>Hi, I'm <b>Kunal</b> 👋</h1>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=70A5FD&width=480&lines=AI+Engineer+%C2%B7+NLP+%C2%B7+%E6%97%A5%E6%9C%AC%E8%AA%9E%E5%AD%A6%E7%BF%92%E4%B8%AD;Building+multilingual+LLM+systems;FastAPI+%C2%B7+LangChain+%C2%B7+MeCab+%C2%B7+FAISS;Pithoragarh+%E2%86%92+Bengaluru" alt="Typing SVG" />
 
 <br/><br/>
 
-Building AI systems that understand what's actually being said —<br/>not just what the transcript shows.
+Building AI systems that understand what's actually being said —
+not just what the transcript shows.
 
 <br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=aiKunalBisht&color=70a5fd&style=flat-square&label=Visitors" />&nbsp;
 <img src="https://img.shields.io/badge/%F0%9F%94%A7%20Building-TranscriptAI%20%E2%80%94%20NLP%20Pipeline-6e40c9?style=flat-square" />&nbsp;
 <img src="https://wakatime.com/badge/user/YOUR_WAKATIME_USER_ID.svg?style=flat-square" />
-
-</td>
-<td align="right" valign="middle" width="42%">
-
-<!-- Download an anime/lofi mountain night GIF, create an assets/ folder in this repo, upload as banner.gif -->
-<img src="https://github.com/user-attachments/assets/cd39f104-0cc1-47a3-917c-c0169885cb5c" width="100%" alt="banner"/>
-
-</td>
-</tr>
-</table>
 
 ---
 
@@ -36,10 +23,10 @@ Building AI systems that understand what's actually being said —<br/>not just 
 
 ### 👤 About Me
 
-🖥️ &nbsp;**Interest:** GenAI · NLP · AI Applications  
-🎯 &nbsp;**Currently:** Building TranscriptAI (audio → insights)  
-📖 &nbsp;**Learning:** 日本語 (JLPT N5 → N3)  
-📍 &nbsp;**Background:** CSE (B.Tech) · Bengaluru, India  
+🖥️ &nbsp;**Interest:** GenAI · NLP · AI Applications
+🎯 &nbsp;**Currently:** Building TranscriptAI (audio → insights)
+📖 &nbsp;**Learning:** 日本語 (JLPT N5 → N3)
+📍 &nbsp;**Background:** CSE (B.Tech) · Bengaluru, India
 
 </td>
 <td valign="top" align="left" width="50%">
@@ -58,51 +45,49 @@ Building AI systems that understand what's actually being said —<br/>not just 
 
 ## 👾 Outside the Terminal
 
-I'm from Pithoragarh, Uttarakhand, and currently based in Bengaluru.
+From Pithoragarh — a hill town in the Himalayas where you either figure things out or you don't. Now in Bengaluru. Cooking for myself, studying in cabs, building on days off. Bengaluru is on some kind of sugar detox. I didn't get the memo.
 
-Most of my days involve balancing work, learning, and building things. I enjoy experimenting with technology, exploring AI applications, and turning ideas into projects that actually work. I tend to learn best by getting my hands dirty, making mistakes, and figuring things out along the way.
+My friends know two versions of me. The one who cracks jokes until nobody can breathe — full brainrot, zero filter, completely switched off. And the one who opens a laptop and they go quiet. Same person. I find this funny. They find it confusing.
 
-Outside technology, I'm quite into sports. Cricket, volleyball, football, and badminton have always been part of my life. Growing up in the hills, being outdoors and playing sports was simply a part of everyday life.
+When I'm away from the screen — cricket, volleyball, football, badminton. Club member in all of them. Played a practice match last week. Body's still not forgiven me. Worth it. Growing up in Pithoragarh, sport wasn't a hobby — it was just what you did. I carry that everywhere.
 
-I'm also learning Japanese. What initially started as an interest in anime gradually turned into an appreciation for the language, culture, communication, and attention to detail. That curiosity has even found its way into my projects through experiments with **Keigo detection** and **Nemawashi identification**.
+Japan is a longer story. It started with anime. It didn't end there. The cleanliness, the precision, the way people treat each other's time like it actually matters — work culture where discipline isn't performed, it's just the standard. I study the language. I built keigo detection and nemawashi identification into my software before any job description ever asked me to. These aren't separate interests. They're the same instinct.
 
-I enjoy a good laugh, pointless conversations, competitive sports, and the occasional deep dive into something I probably didn't need to spend hours figuring out.
-
-**Still learning. Still building. Always curious.**
+I want to keep growing every single day. Not as a resume line. Just as a fact.
 
 ---
 
 ## Projects
 
-**[TranscriptAI](https://github.com/aiKunalBisht/Transcript-ai)** · [Live](https://huggingface.co/spaces/KunalTheBeast/TranscriptAI)  
+**[TranscriptAI](https://github.com/aiKunalBisht/Transcript-ai)** · [Live](https://huggingface.co/spaces/KunalTheBeast/TranscriptAI)
 Meeting intelligence for EN · HI · JA. Started at 22% accuracy. The model wasn't the problem — my understanding of the domain was. Two months in Japanese business linguistics later: 93.8% across five iterations. Every drop had a cause. Every fix had a reason.
 
 `FastAPI` `Groq` `MeCab` `FAISS` `ChromaDB` `Redis` `Docker` `MLflow` `21 tests passing`
 
 ---
 
-**[RAG-Wikipedia](https://github.com/aiKunalBisht/rag-wikipedia)**  
+**[RAG-Wikipedia](https://github.com/aiKunalBisht/rag-wikipedia)**
 241k articles → ~39k semantic chunks → sub-50ms vector search on CPU. Built to find where RAG actually breaks at scale.
 
 `Python` `FAISS` `FastAPI` `HuggingFace`
 
 ---
 
-**CollegeTruth · Production backend · 5,000+ users**  
+**CollegeTruth · Production backend · 5,000+ users**
 300ms → 85ms through query profiling and indexing, not rewrites. JWT RBAC across user roles. Monolith → microservices that reduced deploy complexity instead of adding to it.
 
 `Node.js` `MongoDB` `TypeScript` `Next.js`
 
 ---
 
-**[TransitIntel](https://github.com/aiKunalBisht/TransitIntel)**  
+**[TransitIntel](https://github.com/aiKunalBisht/TransitIntel)**
 Raw CSV to deployed prediction API. XGBoost, feature engineering, Plotly dashboards, Gunicorn + Nginx. Full MLOps ownership, end to end.
 
 ---
 
 ## Background
 
-Post Graduate Program, Data Science & Business Analytics — Simplilearn × IBM  
+Post Graduate Program, Data Science & Business Analytics — Simplilearn × IBM
 B.Tech, Computer Science & Engineering — NPSEI
 
 ---
